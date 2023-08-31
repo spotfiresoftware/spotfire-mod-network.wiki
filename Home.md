@@ -1,4 +1,4 @@
-This Mod for TIBCO Spotfire® can be used to visualize relationships and connections between data points. It is highly useful in viewing data where multiple types of relationships may exist between data. By providing a visual and interactive network representation of these data which can be panned, zoomed and highly configured, you are able to do in-depth analysis of relationships in data.
+This Mod for Spotfire® can be used to visualize relationships and connections between data points. It is highly useful in viewing data where multiple types of relationships may exist between data. By providing a visual and interactive network representation of these data which can be panned, zoomed and highly configured, you are able to do in-depth analysis of relationships in data.
 
 This network chart is a [force-directed chart](https://en.wikipedia.org/wiki/Force-directed_graph_drawing) which means it simulates forces between the network nodes in order to render a visually appealing and understandable representation of a network.
 
@@ -6,20 +6,20 @@ Network charts have many use cases such as analyzing connections between people 
 
 # Installation
 
-## Opening the visualization in TIBCO Spotfire® Analyst
+## Opening the visualization in Spotfire® Analyst
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-network/releases), locate and download the .mod file.
-2. Drag the .mod file into an analysis in TIBCO Spotfire® Analyst.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-network/releases), locate and download the .mod file.
+2. Drag the .mod file into an analysis in Spotfire® Analyst.
 
-For information on how to use and share visualizations mods, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
+For information on how to use and share visualizations mods, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
 
-## Running the project in TIBCO Spotfire®
+## Running the project in Spotfire®
 
-1. From this repository [Releases section](https://github.com/tibcoSoftware/spotfire-mod-network/releases), locate and download the source code.
-2. [Build the project](https://github.com/tibcoSoftware/spotfire-mod-network) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
-3. Open an analysis in TIBCO Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
+1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-network/releases), locate and download the source code.
+2. [Build the project](https://github.com/spotfiresoftware/spotfire-mod-network) in your preferred code editor. [Microsoft Visual Studio Code](https://code.visualstudio.com) is highly recommended.
+3. Open an analysis in Spotfire® and select Tools > Development > Create visualization mod from the menubar to connect to the project.
 
-For information on how to get started with visualization mod development, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
+For information on how to get started with visualization mod development, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_how_to_use_a_visualization_mod.htm).
 
 # Data Requirement
 
